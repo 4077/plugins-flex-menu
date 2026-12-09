@@ -2,7 +2,7 @@
     "name": "fed/plugins-flex-menu",
     "type": "ewma-module",
     "description": "ewma flexMenu plugin",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "authors": [
         {
             "name": "fed",
@@ -11,6 +11,7 @@
     ],
     "minimum-stability": "stable",
     "require": {
+        "php": ">=8.5",
         "fed/ewma-module-installer-plugin": "~0.0.1"
     }
 }
