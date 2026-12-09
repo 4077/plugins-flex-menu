@@ -2,6 +2,7 @@
     "name": "fed/plugins-flex-menu",
     "type": "ewma-module",
     "description": "ewma flexMenu plugin",
+    "version": "0.1.0",
     "authors": [
         {
             "name": "fed",
