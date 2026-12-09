@@ -2,6 +2,7 @@
     "name": "fed/plugins-flex-menu",
     "type": "ewma-module",
     "description": "ewma flexMenu plugin",
+    "license": "MIT",
     "version": "0.2.0",
     "authors": [
         {
